@@ -1,6 +1,6 @@
 import z from 'zod'
 
-export const VResults = z.array(
+export const VMoviesResults = z.array(
   z.object({
     adult: z.boolean(),
     backdrop_path: z.string(),
@@ -17,10 +17,12 @@ export const VResults = z.array(
     video: z.boolean(),
     vote_average: z.number(),
     vote_count: z.number(),
+    original_name: z.string().nullish(),
+    name: z.string().nullish(),
   }),
 )
 
-export const latestMoviesValidation = z.object({
+export const moviesValidation = z.object({
   page: z.number(),
-  results: VResults,
+  results: VMoviesResults,
 })

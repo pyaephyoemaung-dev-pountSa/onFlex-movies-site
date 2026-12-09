@@ -7,6 +7,7 @@ import '../styles.css'
 import { Navbar } from '#/components/layouts/navbar'
 import type { QueryClient } from '@tanstack/react-query'
 import { ThemeProvider } from '#/components/layouts/theme-provider'
+import { Footer } from '#/components/layouts/footer'
 
 interface MyRouterContext {
   queryClient: QueryClient
@@ -21,6 +22,7 @@ function RootComponent() {
       <ThemeProvider storageKey="vite-ui-theme">
         <Navbar />
         <Outlet />
+        <Footer />
       </ThemeProvider>
       <TanStackDevtools
         config={{

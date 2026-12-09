@@ -9,9 +9,9 @@ export const Categories = ({ tab, handleTabChange }: Props) => {
   return (
     <div>
       <Tabs value={tab} onValueChange={handleTabChange}>
-        <TabsList variant="line" className="text-white flex gap-x-3">
-          <TabsTrigger value={'movies'}>Movies</TabsTrigger>
-          <TabsTrigger value={'tv'}>TV Shows</TabsTrigger>
+        <TabsList variant="line" className="flex gap-x-3">
+          <TabsTrigger value={'movies'} className='text-white'>Movies</TabsTrigger>
+          <TabsTrigger value={'tv'} className='text-white'>TV Shows</TabsTrigger>
         </TabsList>
       </Tabs>
     </div>
